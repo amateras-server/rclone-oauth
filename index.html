@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>rclone-amaters</title>
+  <meta name="description" content="rclone-amaters is an internal backup tool used by the operators of Amateras SMP to back up server data to Google Drive with rclone.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>rclone-amaters</h1>
+    <p class="subtitle">Internal backup tool for Amateras SMP</p>
+
+    <nav>
+      <a href="./">Home</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="https://github.com/amateras-server/rclone-oauth/issues">Contact</a>
+    </nav>
+
+    <h2>About this app</h2>
+    <p>
+      rclone-amaters is the OAuth client used by the operators of
+      <a href="https://github.com/amateras-server">Amateras SMP</a>, a Japanese Minecraft server community,
+      to connect <a href="https://rclone.org/">rclone</a> to Google Drive.
+      It is used to back up and synchronize the community's own server data
+      (such as world backups and configuration files) to the operators' Google Drive.
+    </p>
+    <p class="ja">
+      rclone-amaters は、日本の Minecraft サーバーコミュニティ Amateras SMP の運営者が、
+      rclone を Google Drive に接続するために使用する OAuth クライアントです。
+      コミュニティ自身のサーバーデータ（ワールドのバックアップや設定ファイルなど）を、
+      運営者の Google Drive にバックアップ・同期する目的で使用します。
+    </p>
+
+    <div class="card">
+      <strong>This is not a public service.</strong>
+      Only the server operators sign in to this app with their own Google accounts.
+      It does not offer sign-up, and it is not intended for use by the general public.
+      <p class="ja">本アプリは一般向けのサービスではありません。サーバー運営者が自身の Google アカウントでのみ使用します。</p>
+    </div>
+
+    <h2>How Google user data is used</h2>
+    <ul>
+      <li>The app requests access to Google Drive so that rclone can upload, download, list and delete backup files.</li>
+      <li>Data is used only for backing up and restoring Amateras SMP server data.</li>
+      <li>Data is never sold, shared with third parties, or used for advertising.</li>
+    </ul>
+    <p class="ja">
+      Google Drive へのアクセスは、rclone によるバックアップファイルのアップロード・ダウンロード・一覧取得・削除のためだけに使用します。
+      データを販売したり、第三者に提供したり、広告に利用したりすることはありません。
+    </p>
+    <p>See the <a href="privacy.html">Privacy Policy</a> for details. / 詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+
+    <h2>Contact</h2>
+    <p>
+      Please open an issue on
+      <a href="https://github.com/amateras-server/rclone-oauth/issues">GitHub</a>.
+    </p>
+    <p class="ja">お問い合わせは <a href="https://github.com/amateras-server/rclone-oauth/issues">GitHub Issues</a> からお願いします。</p>
+
+    <footer>
+      &copy; 2026 Amateras SMP
+    </footer>
+  </main>
+</body>
+</html>
