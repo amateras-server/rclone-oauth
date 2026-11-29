@@ -1,6 +1,6 @@
 # rclone-oauth
 
-Homepage and privacy policy for **rclone-amaters**, the Google OAuth client used by the Amateras SMP operators to back up server data to Google Drive with [rclone](https://rclone.org/).
+Homepage and privacy policy for **rclone-amateras**, the Google OAuth client used by the Amateras SMP operators to back up server data to Google Drive with [rclone](https://rclone.org/).
 
 Google requires a homepage URL and a privacy policy URL before an OAuth app can be published to production. This repository hosts those pages on GitHub Pages.
 
